@@ -4,11 +4,10 @@
     <string name="btn_login" translatable="false">Login</string>
     <string name="app_name" translatable="false">permissions_app</string>
     <string name="cond_rotation" translatable="false">Auto-rotate off</string>
-    <string name="cond_power_save" translatable="false">Battery saver on</string>
     <string name="cond_dark" translatable="false">Dark theme on</string>
     <string name="cond_headphones" translatable="false">Headphones connected</string>
     <string name="cond_silent" translatable="false">Silent mode</string>
-    <string name="cond_alarm" translatable="false">Alarm set to 08:00</string>
+    <string name="cond_event" translatable="false">Calendar event today</string>
     <string name="conditions_title">To log in, you need:</string>
     <string name="welcome_message">🎉 You\'re in!</string>
     <string name="title_denied">Access denied</string>
