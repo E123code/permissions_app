@@ -40,7 +40,6 @@ class MainActivity : AppCompatActivity() {
 
         binding.login.setOnClickListener {
             val typed = binding.password.text.toString()
-            checker.logConditions(typed)
 
             val conditionsOk = updateConditions()
             val passwordOk = checker.isPasswordCorrect(typed)
@@ -64,7 +63,6 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        checker.logConditions(binding.password.text.toString())
         updateConditions()
     }
 

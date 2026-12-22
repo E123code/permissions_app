@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="24dp"
-        android:textSize="16sp" />
+        android:textSize="24sp" />
 
     <EditText
         android:id="@+id/password"
@@ -20,6 +20,7 @@
         android:minHeight="48dp"
         android:hint="@string/hint_password"
         android:textColorHint="@color/grey"
+        android:textSize="24sp"
         android:autofillHints="password"
         android:inputType="numberPassword" />
 
@@ -28,12 +29,13 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:minHeight="48dp"
-        android:text="@string/btn_login" />
+        android:text="@string/btn_login"
+        android:textSize="24sp"/>
 
     <TextView
         android:id="@+id/status"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        android:textSize="16sp" />
+        android:textSize="24sp" />
 </LinearLayout>

@@ -10,7 +10,6 @@ import android.media.AudioManager
 import android.os.BatteryManager
 import android.provider.CalendarContract
 import android.provider.Settings
-import android.util.Log
 import androidx.core.content.ContextCompat
 import java.util.Calendar
 
@@ -68,14 +67,5 @@ class ConditionChecker(private val context: Context) {
         )?.use { return it.count > 0 }
         return false
     }
-    fun logConditions(typed: String) {
-        val tag = "CONDITIONS"
-        Log.d(tag, "Battery level: ${batteryLevel()}%  (typed: '$typed')")
-        Log.d(tag, "Auto-rotate locked: ${isRotationLocked()}")
-        Log.d(tag, "Dark theme: ${isDarkTheme()}")
-        Log.d(tag, "Audio outputs: " + audio.getDevices(AudioManager.GET_DEVICES_OUTPUTS)
-            .joinToString { "${it.productName} (type ${it.type})" })
-        Log.d(tag, "Ringer mode: ${audio.ringerMode}  (0 = silent, 1 = vibrate, 2 = normal)")
-        Log.d(tag, "------------------------------")
-    }
+
 }
